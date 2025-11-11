@@ -1,0 +1,9 @@
+This is a sample text file for testing the Word Count Tool.
+The application can process various types of content including:
+- Manual text input through the GUI
+- File content loaded from disk
+- Different formatting options
+
+The tool demonstrates advanced File and String handling concepts in Java.
+It includes backend database connectivity using H2 database for storing processed content.
+Students can learn about entity-repository-DAO patterns and GUI development with Swing.
